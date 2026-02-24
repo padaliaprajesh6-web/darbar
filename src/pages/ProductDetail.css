@@ -1,0 +1,77 @@
+.detail-container {
+  display: flex;
+  gap: 3rem;
+  padding: 3rem;
+  background: #f5f5f5;
+}
+
+.detail-left img {
+  width: 450px;
+  border-radius: 12px;
+}
+
+.detail-right {
+  max-width: 500px;
+}
+
+.detail-right h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: #f4b400;
+  margin-bottom: 10px;
+}
+
+.description {
+  margin: 15px 0;
+  color: #555;
+}
+
+.size-options button {
+  padding: 8px 15px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.size-options button.selected {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-selector button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.detail-buttons button {
+  padding: 12px 25px;
+  margin-right: 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.detail-buttons button:first-child {
+  background: #1e88e5;
+}
+
+.detail-buttons .buy {
+  background: #28a745;
+}
